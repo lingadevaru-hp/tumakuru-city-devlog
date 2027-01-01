@@ -1,6 +1,6 @@
 # Tumakuru City — Public Development Showcase & Devlog
 
-[Visit Tumakuru Open World](https://openworld.lingadevaru.net/) · [Alternate domain](https://openworld.lingadevaru.in/)
+[Play Tumakuru](https://play.lingadevaru.in/) · [Official website](https://openworld.lingadevaru.in/) · [Alternate website](https://openworld.lingadevaru.net/)
 
 **Developers:** [lingadevaru-hp](https://github.com/lingadevaru-hp) & [Darshan2551](https://github.com/Darshan2551)
 

@@ -2,7 +2,11 @@
 
 **Developers:** `lingadevaru-hp`, `Darshan2551`
 
-## 2027-01-01 — [Tumakuru Open World website](https://openworld.lingadevaru.net/)
+## 2027-01-01 — [Explore Tumakuru](https://play.lingadevaru.in/)
+
+Start outside Tumakuru Railway Station, board the train or take an auto across town. Change your outfit, follow the missing notebook through six chapters, or head straight to Amanikere at sunset. Use the city map to pick your next stop.
+
+## 2027-01-01 — [Tumakuru Open World website](https://openworld.lingadevaru.in/)
 
 Explore Amanikere Lake, the market and the station at night or in golden light. Switch outfits, open the gallery and turn on the original soundtrack.
 
