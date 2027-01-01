@@ -2,9 +2,9 @@
 
 **Developers:** `lingadevaru-hp`, `Darshan2551`
 
-> **Developer / Agent Notice (Hardcoded):**  
-> - **Public Devlog / Proxy Repository (This Repo):** `lingadevaru-hp/tumakuru-city-devlog` (ALWAYS PUBLIC — devlogs, PR titles, feature & bug-fix summaries only)  
-> - **Private Source Repository:** `lingadevaru-hp/tumakuru-open-world-game` (ALWAYS PRIVATE — real source code & assets)
+## 2027-01-01 — [Tumakuru Open World website](https://openworld.lingadevaru.net/)
+
+Explore Amanikere Lake, the market and the station at night or in golden light. Switch outfits, open the gallery and turn on the original soundtrack.
 
 ## 2027-01-01 — Project Initialization & Automated Devlog Setup
 - Initialized private development repository and public devlog showcase (`tumakuru-city-devlog`).
